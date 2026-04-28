@@ -1,0 +1,6 @@
+module.exports = {
+  BOT_TOKEN: "8667055290:AAEw2XDPc12lRJtfGUxLJnIXlu-9PyTB6mo",
+  OWNER_ID: ["8710590020"],
+};
+
+//NOTE: JANGAN DI JUAL 
